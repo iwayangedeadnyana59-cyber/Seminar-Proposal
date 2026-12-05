@@ -1,0 +1,1 @@
+Folder Notebook berisi source code Python untuk pengembangan Dashboard Business Intelligence Multi-Unit. File mencakup program utama Streamlit, proses ETL, pengelolaan data, analisis bisnis, dan kebutuhan library Python.
